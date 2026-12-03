@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-03",
+  "unique_discovery_repos": 223,
+  "queries": [
+    {
+      "query": "\"Google Ads\" agent",
+      "returned": 25,
+      "matched": 344,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:16.154Z",
+      "finished_at": "2026-12-03T00:56:20.164Z"
+    },
+    {
+      "query": "\"Meta Ads\" agent",
+      "returned": 25,
+      "matched": 338,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:16.154Z",
+      "finished_at": "2026-12-03T00:56:19.734Z"
+    },
+    {
+      "query": "ads mcp",
+      "returned": 25,
+      "matched": 1859,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:16.155Z",
+      "finished_at": "2026-12-03T00:56:19.739Z"
+    },
+    {
+      "query": "\"paid media\" agent",
+      "returned": 25,
+      "matched": 60,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:19.734Z",
+      "finished_at": "2026-12-03T00:56:23.440Z"
+    },
+    {
+      "query": "advertising AI",
+      "returned": 25,
+      "matched": 1617,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:19.740Z",
+      "finished_at": "2026-12-03T00:56:22.886Z"
+    },
+    {
+      "query": "advertising bidding",
+      "returned": 25,
+      "matched": 131,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:20.164Z",
+      "finished_at": "2026-12-03T00:56:23.446Z"
+    },
+    {
+      "query": "\"marketing mix\"",
+      "returned": 25,
+      "matched": 1321,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:22.887Z",
+      "finished_at": "2026-12-03T00:56:26.336Z"
+    },
+    {
+      "query": "ads agent",
+      "returned": 25,
+      "matched": 2121,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:23.441Z",
+      "finished_at": "2026-12-03T00:56:27.288Z"
+    },
+    {
+      "query": "\"TikTok Ads\"",
+      "returned": 25,
+      "matched": 457,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:23.446Z",
+      "finished_at": "2026-12-03T00:56:27.033Z"
+    },
+    {
+      "query": "\"Amazon Ads\" AI",
+      "returned": 25,
+      "matched": 47,
+      "incomplete_results": false,
+      "started_at": "2026-12-03T00:56:26.337Z",
+      "finished_at": "2026-12-03T00:56:29.999Z"
+    }
+  ],
+  "shortlist": [
+    {
+      "repo": "AgriciDaniel/claude-ads",
+      "stars": 11500,
+      "forks": 1650,
+      "observed_at_utc": "2026-12-03T00:56:19.150Z",
+      "source": {
+        "path": "README.md",
+        "blob_sha": "c40f7cb9f0706a5a2b4cb78211f5664f8b26e526",
+        "sha256": "5cd7734df6c70e0a16a9dff174554a96390624db5503082e3cb191e013ad74f5",
+        "byte_size": 22779,
+        "head_commit": "660b53340df3a0fb58347d3b4ea5bd4feff3145b",
+        "pinned_url": "https://github.com/AgriciDaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/README.md",
+        "fetched_at_utc": "2026-12-03T00:56:21.384Z"
+      },
+      "evidence_lines": [
+        84,
+        88,
+        104,
+        275
+      ],
+      "comparison": {
+        "observed_at_utc": "2026-12-02T04:59:47.790Z",
+        "stars": 11485,
+        "forks": 1646
+      }
+    },
+    {
+      "repo": "irinabuht12-oss/google-ads-meta-ads-mcp",
+      "stars": 8412,
+      "forks": 371,
+      "observed_at_utc": "2026-12-03T00:56:19.150Z",
+      "source": {
+        "path": "README.md",
+        "blob_sha": "3087d3447733f3cf292bf39feae342dc6d90d969",
+        "sha256": "70a3a967308e2074f623482537e34d6fcaeab1f2af6545334799638872e49e00",
+        "byte_size": 30493,
+        "head_commit": "a4911a848c5c698484f6d02b84e1585010895a44",
+        "pinned_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp/blob/a4911a848c5c698484f6d02b84e1585010895a44/README.md",
+        "fetched_at_utc": "2026-12-03T00:56:21.201Z"
+      },
+      "evidence_lines": [
+        15,
+        21,
+        23,
+        56
+      ],
+      "comparison": {
+        "observed_at_utc": "2026-12-02T04:59:47.790Z",
+        "stars": 8399,
+        "forks": 371
+      }
+    },
+    {
+      "repo": "pipeboard-co/meta-ads-mcp",
+      "stars": 1397,
+      "forks": 288,
+      "observed_at_utc": "2026-12-03T00:56:19.150Z",
+      "source": {
+        "path": "README.md",
+        "blob_sha": "56349dbe662a22d6dccf52bc3953d2c3a452890a",
+        "sha256": "a52a820fdaa796191fb4092680b0caceccb571206a601e938f250c228b9214fc",
+        "byte_size": 31892,
+        "head_commit": "5ba9b7da21aca61392d546f3b3d59ef05ea021a1",
+        "pinned_url": "https://github.com/pipeboard-co/meta-ads-mcp/blob/5ba9b7da21aca61392d546f3b3d59ef05ea021a1/README.md",
+        "fetched_at_utc": "2026-12-03T00:56:21.407Z"
+      },
+      "evidence_lines": [
+        43,
+        85,
+        179
+      ],
+      "comparison": {
+        "observed_at_utc": "2026-12-02T04:59:47.790Z",
+        "stars": 1394,
+        "forks": 288
+      }
+    },
+    {
+      "repo": "googleads/google-ads-mcp",
+      "stars": 1260,
+      "forks": 398,
+      "observed_at_utc": "2026-12-03T00:56:19.150Z",
+      "source": {
+        "path": "README.md",
+        "blob_sha": "f7324245db0a81100553931eec7f4077f0cd053e",
+        "sha256": "b2ab926338f69f3246310acc962f882f6ca76d079e7754bd3105bf8ba5e74c6b",
+        "byte_size": 22206,
+        "head_commit": "c4fd32e9b9dbfce0a4a119c43be3a72704fddb36",
+        "pinned_url": "https://github.com/googleads/google-ads-mcp/blob/c4fd32e9b9dbfce0a4a119c43be3a72704fddb36/README.md",
+        "fetched_at_utc": "2026-12-03T00:56:21.352Z"
+      },
+      "evidence_lines": [
+        165,
+        168,
+        170,
+        187,
+        378
+      ],
+      "comparison": {
+        "observed_at_utc": "2026-12-02T04:59:47.790Z",
+        "stars": 1259,
+        "forks": 395
+      }
+    },
+    {
+      "repo": "GML-MMGroup/AdCraft",
+      "stars": 984,
+      "forks": 114,
+      "observed_at_utc": "2026-12-03T00:56:19.150Z",
+      "source": {
+        "path": "README.md",
+        "blob_sha": "61d37fcc3b943a7ae31af62f1626d0591933282a",
+        "sha256": "b0df1521a2bf0d39905227198f68bc15b9a959e2b2fae9d61e5f575e135c763d",
+        "byte_size": 20455,
+        "head_commit": "9a7b584b79894d7f293021adb2669a1842b5db66",
+        "pinned_url": "https://github.com/GML-MMGroup/AdCraft/blob/9a7b584b79894d7f293021adb2669a1842b5db66/README.md",
+        "fetched_at_utc": "2026-12-03T00:56:21.399Z"
+      },
+      "evidence_lines": [
+        74,
+        94,
+        100,
+        118
+      ],
+      "comparison": {
+        "observed_at_utc": "2026-12-02T04:59:47.790Z",
+        "stars": 965,
+        "forks": 114
+      }
+    },
+    {
+      "repo": "kLOsk/adloop",
+      "stars": 306,
+      "forks": 76,
+      "observed_at_utc": "2026-12-03T00:56:19.150Z",
+      "source": {
+        "path": "README.md",
+        "blob_sha": "953c30ff35bae8b1f65a4db30418fdf6392b8886",
+        "sha256": "ede9479c6e41723c52e4a4fc64c25688ce42ae003330b1b09aa7d18696e77971",
+        "byte_size": 65568,
+        "head_commit": "5cfe37bd9287f1429d849a953aa4368098045d5d",
+        "pinned_url": "https://github.com/kLOsk/adloop/blob/5cfe37bd9287f1429d849a953aa4368098045d5d/README.md",
+        "fetched_at_utc": "2026-12-03T00:56:21.720Z"
+      },
+      "evidence_lines": [
+        63,
+        101,
+        297,
+        299
+      ],
+      "comparison": {
+        "observed_at_utc": "2026-12-02T04:59:47.790Z",
+        "stars": 304,
+        "forks": 76
+      }
+    },
+    {
+      "repo": "langchain-ai/paid-media-agent",
+      "stars": 144,
+      "forks": 31,
+      "observed_at_utc": "2026-12-03T00:56:19.150Z",
+      "source": {
+        "path": "README.md",
+        "blob_sha": "078e05e4a3c0f93641754b72b989e478548a3ce2",
+        "sha256": "1aa5d8b154c9f253ceaa872e1d94b1cad0301d0f23a077582d62bcb3944bc1e6",
+        "byte_size": 12362,
+        "head_commit": "a599253255cd9ddf9141f00c41a2493764f77004",
+        "pinned_url": "https://github.com/langchain-ai/paid-media-agent/blob/a599253255cd9ddf9141f00c41a2493764f77004/README.md",
+        "fetched_at_utc": "2026-12-03T00:56:21.398Z"
+      },
+      "evidence_lines": [
+        35,
+        97,
+        104,
+        130
+      ],
+      "comparison": {
+        "observed_at_utc": "2026-12-02T04:59:47.790Z",
+        "stars": 143,
+        "forks": 31
+      }
+    }
+  ]
+}
